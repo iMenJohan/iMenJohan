@@ -495,12 +495,6 @@ With **10+ years** of hands-on experience across the full development stack, I'v
 
 ---
 
-## 📊 GitHub Contributions
-
-<div align="center">
-
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=unistar18&theme=github-dark&hide_border=true&hide_title=false&area=true&custom_title=GitHub%20Contribution%20Graph&bg_color=0D1117&color=58A6FF&line=58A6FF&point=79C0FF)
-
 
 </div>
 
